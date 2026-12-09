@@ -1,20 +1,20 @@
 {
-  "name": "serpyco_rs",
-  "package": "serpyco-rs",
-  "version": "1.0.0",
-  "title": "مكتبة serpyco_rs — مكتبة serpyco_rs للغة APL للغة APL",
-  "description": "مكتبة serpyco_rs للغة APL. كلمات عربية للغة APL تلف حزمة serpyco_rs.",
-  "entry": "serpyco_rs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "serpyco-rs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "serpyco_rs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-serpyco_rs"
+ "name": "serpyco_rs",
+ "package": "serpyco-rs",
+ "version": "1.0.0",
+ "title": "مكتبة serpyco_rs للغة APL",
+ "description": "مكتبة serpyco_rs للغة APL. كلمات عربية للغة APL تلف حزمة serpyco_rs.",
+ "entry": "serpyco_rs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "serpyco-rs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "serpyco_rs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-serpyco_rs"
 }
